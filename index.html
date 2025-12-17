@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéCatch PWA</title>
+    <meta name="description" content="Simulateur de capture Pokémon PWA - Attrapez-les tous !">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ef5350">
+    
+    <!-- iOS support -->
+    <link rel="apple-touch-icon" href="https://pokeapi.co/static/pokeapi_256.32709971.png">
+    <meta name="apple-mobile-web-app-status-bar" content="#ef5350">
+</head>
+<body>
+    <header>
+        <h1>PokéCatch</h1>
+        <button id="dark-mode-toggle" aria-label="Toggle Dark Mode">🌙</button>
+    </header>
+
+    <main>
+        <section id="encounter-zone">
+            <div id="pokemon-card" class="card">
+                <p>Chargement...</p>
+            </div>
+            
+            <div class="actions">
+                <button id="catch-btn" disabled>Lancer Pokéball (3)</button>
+                <button id="flee-btn" disabled>Fuir</button>
+            </div>
+        </section>
+
+        <section id="team-zone">
+            <h2>Mon Équipe (0/6)</h2>
+            <div id="team-list"></div>
+        </section>
+
+        <section id="pokedex-zone">
+            <button id="toggle-pokedex">Afficher le Pokédex Global</button>
+            <div id="pokedex-list" class="hidden"></div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js');
+            });
+        }
+    </script>
+</body>
+</html>

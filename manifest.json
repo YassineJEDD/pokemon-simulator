@@ -1,0 +1,25 @@
+{
+  "name": "PokéCatch Simulator",
+  "short_name": "PokéCatch",
+  "description": "Attrapez les 151 Pokémon originaux dans cette PWA !",
+  "id": "/pokemon-simulator/",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ef5350",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://pokeapi.co/static/pokeapi_256.32709971.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://pokeapi.co/static/pokeapi_256.32709971.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
